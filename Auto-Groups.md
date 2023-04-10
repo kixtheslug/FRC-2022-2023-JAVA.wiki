@@ -1,1 +1,1 @@
-placeholder
+Auto groups are used to run a certain auto process by scheduling a sequence of commands to run sequentially.
