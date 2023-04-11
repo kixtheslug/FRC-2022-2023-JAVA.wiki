@@ -11,4 +11,4 @@ https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/
 ## Things to note
 1. When reading the values of the gyroscope, it goes from -180 to 180 for all three axis
 2. The gyro will calibrate every time it is powered or code is pushed onto the roboRio
-3. The subsystem for gryoscope we created has an error where the pitch, roll, and yaw do not correspond to the correct axis<br> Currently X is Pitch, Y is Roll, and Z is Yaw
+3. The subsystem for gryoscope we created has an error where the pitch, roll, and yaw do not correspond to the correct axis Currently X is Pitch, Y is Roll, and Z is Yaw
