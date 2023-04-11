@@ -1,8 +1,5 @@
 Commands represent actions the robot can take. Commands run when scheduled, until they are interrupted or their end condition is met. <br><br>
 
-Constructors run once on object allocation. <br>
-Initialize methods run once every time a command is scheduled. <br><br>
-
 ## Structure of a Command <br>
 * The class extends `CommandBase`
 * The constructor runs once on object allocation (only once during the lifetime of the program)
