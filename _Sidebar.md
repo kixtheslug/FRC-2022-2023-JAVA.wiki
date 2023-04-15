@@ -1,2 +1,2 @@
 ## Going somewhere? <br>
-[Home][home]
+[[Home]]
