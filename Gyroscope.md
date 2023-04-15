@@ -12,3 +12,4 @@ Here is the java documentation for the navx <br>
 1. When reading the values of the gyroscope, it goes from -180 to 180 for all three axis
 2. The gyro will calibrate every time it is powered or code is pushed onto the roboRio
 3. The subsystem for gryoscope we created has an error where the pitch, roll, and yaw do not correspond to the correct axis Currently X is Pitch, Y is Roll, and Z is Yaw
+4. This is an IMU devices, which is a device that uses multiple sensors such as gyro, accelerometers, ect.
