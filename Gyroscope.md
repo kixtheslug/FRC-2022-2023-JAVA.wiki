@@ -6,8 +6,7 @@ The gyroscope the 2022-2023 version of this code uses is the navX2 provided by k
 Here is the vendor library link to install the gyroscope class <br>
 [https://dev.studica.com/releases/2023/NavX.json](https://dev.studica.com/releases/2023/NavX.json) <br>
 Here is the java documentation for the navx <br>
-[https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html](https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html) <br>
-[[Google|https://www.google.com/?safe=active&ssui=on]]
+[[https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html]] <br>
 
 ## Things to note
 1. When reading the values of the gyroscope, it goes from -180 to 180 for all three axis
