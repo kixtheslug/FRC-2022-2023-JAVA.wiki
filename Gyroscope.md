@@ -10,6 +10,6 @@ Here is the java documentation for the navx <br>
 
 ## Things to note
 1. When reading the values of the gyroscope, it goes from -180 to 180 for all three axis
-2. The gyro will calibrate every time it is powered or code is pushed onto the roboRio
+2. The gyro will calibrate every time it is powered and by command. Powered usually takes around 30 seconds to fully boot up so its been told, but command goes by fast.
 3. The subsystem for gryoscope we created has an error where the pitch, roll, and yaw do not correspond to the correct axis Currently X is Pitch, Y is Roll, and Z is Yaw
 4. This is an IMU devices, which is a device that uses multiple sensors such as gyro, accelerometers, ect.
