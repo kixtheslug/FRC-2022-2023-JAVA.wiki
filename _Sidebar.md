@@ -2,6 +2,7 @@
 * [[Home]]
 * [Auto Groups](Auto-Groups)
 * [Commands](Commands-&-Command-Groups)
-* [Sensor - Gyroscope](Gyroscope)
-* [Sensor - Limelight](Limelight)
+* Sensors
+  * [Gyroscope](Gyroscope)
+  * [Limelight](Limelight)
 * [Boards](Shuffleboard)
