@@ -3,13 +3,13 @@ Auto groups are used to run a certain auto process by scheduling a sequence of c
 ***
 # Types of `CommandGroups`
 1. `ParallelCommandGroup`
-  * Runs multiple commands simultaneously until **all** have reached their end goal (aka the isFinished command returns true)
+   * Runs multiple commands simultaneously until **all** have reached their end goal (aka the isFinished command returns true)
 2. `ParallelDeadlineGroup`
-  * Runs multiple commands simultaneously until **a specific command** has reached it's end goal
+   * Runs multiple commands simultaneously until **a specific command** has reached it's end goal
 3. `ParallelRaceGroup`
-  * Runs multiple commands simultaneously until **one** have reached their end goal
+   * Runs multiple commands simultaneously until **one** have reached their end goal
 4. `SequentialCommandGroup`
-  * Runs multiple commands one at a time, moving onto the next once the current command has reached it's end goal
+   * Runs multiple commands one at a time, moving onto the next once the current command has reached it's end goal
 ***
 # Creating `CommandGroups`
 `CommandGroupsBase` are an extension of `CommandBase` (this is the class used to create normal commands), however you do not need all the functions. The only thing that you will need is a `constructor`. <br>
