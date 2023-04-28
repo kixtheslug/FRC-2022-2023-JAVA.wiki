@@ -9,3 +9,6 @@ Commands represent actions the robot can take. Commands run when scheduled, unti
 * The `end()` method is called when the command ends
 * The `isFinished()` method contains a condition that checks if the command should end or not. It will return `true` if the command should end and `false` if the command is still in progress. <br>
 The end condition is written by the user and the method runs repeatedly while the command is scheduled.
+
+## Things to note<br>
+* 
