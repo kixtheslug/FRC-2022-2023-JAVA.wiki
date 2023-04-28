@@ -18,3 +18,11 @@ This wiki is dedicated to this teaching the basics of WPILib to anyone.
 * Vision
 * PID
 * Path Planning
+
+## Resources
+Java
+* (Java Tutorial From Comp Sci A)[https://youtube.com/playlist?list=PLmpmyPywZ443PFI8YF3ZMmoEcRfxXckdH]
+* (W3School Java)[https://www.w3schools.com/java/default.asp]
+Learning about Command Based
+* [Part 1](https://www.youtube.com/watch?v=C5DqnIu6g8k)
+* [Part 2](https://www.youtube.com/watch?v=swhAj7g_Vyc)
