@@ -6,12 +6,15 @@ This wiki is dedicated to this teaching the basics of WPILib to anyone.
 * Start With Learning How 2 Code (Java is not the best for beginners but for the robot, we use java)
 * Learn How 2 Read Documentation
 * Learn Java (up to object orientated)
+* Learn about Driver Station & What Are Dashboards
 * Learn About How WPILib works
 > 1. Subsystems
 > 2. Commands
 > 3. Robot Container
-* Dashboards
+* Learn about using motors
+* Learn how to use Dashboards
 
 ## Advance Topics
+* Vision
 * PID
-* Limelight
+* Path Planning
