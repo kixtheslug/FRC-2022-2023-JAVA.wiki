@@ -26,3 +26,12 @@ Java
 Learning about Command Based
 * [Part 1](https://www.youtube.com/watch?v=C5DqnIu6g8k)
 * [Part 2](https://www.youtube.com/watch?v=swhAj7g_Vyc)
+WPILib
+* [Official Website)[https://docs.wpilib.org/en/stable/index.html]
+* [Known Errors] (https://docs.wpilib.org/en/stable/docs/yearly-overview/known-issues.html)
+* [Java Documentation] (https://github.wpilib.org/allwpilib/docs/release/java/index.html)
+* [C++ Documentation] (https://github.wpilib.org/allwpilib/docs/release/cpp/index.html)
+Rev Hardware
+* [API](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information)
+* [Java Documentation] (https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html)
+* [C++ Documentation] (https://codedocs.revrobotics.com/cpp/namespacerev.html)
