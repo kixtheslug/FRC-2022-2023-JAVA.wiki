@@ -5,6 +5,7 @@ This wiki is dedicated to this teaching the basics of WPILib to anyone.
 ## Road Map for beginners
 * Start With Learning How 2 Code (Java is not the best for beginners but for the robot, we use java)
 * Learn How 2 Read Documentation
+* Learn How 2 Use Github
 * Learn Java (up to object orientated)
 * Learn about Driver Station & What Are Dashboards
 * Learn About How WPILib works
