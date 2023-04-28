@@ -18,4 +18,4 @@ Then in the constructor, add the command `addCommands()`, in which you will inpu
 And that's it! Nothing else, you're done. Congrats, but there are some things to note.
 ***
 # Things to note
-1. I need to confirm this but I'm fairly certain that like the Command class, Command Groups' constructor are called once the robot is started (or new code has been pushed onto the rio).
+1. I need to confirm this but I'm fairly certain that like the Command class, Command Groups' constructors are called once the robot is started (or new code has been pushed onto the rio). So keep this in mind when creating the class
